@@ -2,7 +2,7 @@
 
 [UltimateCraft](https://www.curseforge.com/minecraft/mc-mods/monoultimatecraft)の続きです。
 ``前提Mod:なし``
-``(所見殺しな要素が多いため、レシピModをEMIを推奨しております。JEIは対応しておりません。)``
+``(所見殺しな要素が多いため、レシピModにEMIを推奨しております。JEIは対応しておりません。)``
 ``ModLoader:Forge``
 ``MinecraftVersion:1.20.1``
 
